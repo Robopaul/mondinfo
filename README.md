@@ -1,6 +1,6 @@
 # Mond-Info: Produktseite und Validierung
 
-Öffentliche Seiten zur App Mond-Info: Mondkalender (iPhone, iPad, Android).
+Öffentliche Seiten zur App Mond-Info: Mondkalender (iPhone und Android).
 
 **https://robopaul.github.io/mondinfo/** – Validierung:
 https://robopaul.github.io/mondinfo/validierung.html
