@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://robopaul.github.io/mondinfo/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://robopaul.github.io/mondinfo/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://robopaul.github.io/mondinfo/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://robopaul.github.io/mondinfo/en/"/>
+  </url>
+  <url>
+    <loc>https://robopaul.github.io/mondinfo/en/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://robopaul.github.io/mondinfo/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://robopaul.github.io/mondinfo/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://robopaul.github.io/mondinfo/en/"/>
+  </url>
+  <url>
+    <loc>https://robopaul.github.io/mondinfo/validierung.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://robopaul.github.io/mondinfo/validierung.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://robopaul.github.io/mondinfo/en/validierung.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://robopaul.github.io/mondinfo/en/validierung.html"/>
+  </url>
+  <url>
+    <loc>https://robopaul.github.io/mondinfo/en/validierung.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://robopaul.github.io/mondinfo/validierung.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://robopaul.github.io/mondinfo/en/validierung.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://robopaul.github.io/mondinfo/en/validierung.html"/>
+  </url>
+</urlset>
